@@ -1,4 +1,4 @@
-My project is in the osu_project/ folder.
+My project is at https://github.com/Biscuitwww/Osu-star-rating-and-real-difficulty/tree/main
 
 To view it: open osu_project/osu_project.ipynb. The notebook was already run, so every table, figure, and result is visible without running anything.
 To re-run it: open the notebook from inside the osu_project/ folder and run it.
