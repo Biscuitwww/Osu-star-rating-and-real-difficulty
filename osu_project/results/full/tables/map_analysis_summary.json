@@ -1,0 +1,33 @@
+{
+ "n_maps": 12424,
+ "ci_only_share_significant": 0.6530103026400516,
+ "bh_significant": 7561,
+ "labels": {
+  "consistent": 7363,
+  "underrated": 2570,
+  "overrated": 2491
+ },
+ "mean_resid_sd_pts": 2.7236170244018774,
+ "rq1_spearman_star_vs_adjusted_difficulty": 0.3620947849072599,
+ "rq1_ci95": [
+  0.3473412785924011,
+  0.3762593971851249
+ ],
+ "split_half_maps": 12374,
+ "split_half_spearman": 0.866694129262763,
+ "accuracy_vs_missrate_index_spearman": 0.5731803420701507,
+ "od_corr_accuracy_index": -0.0942302031439843,
+ "od_corr_missrate_index": -0.021562109325909972,
+ "rq3_residual_spearman_with_attribute": {
+  "star_rating": -0.02212911807314854,
+  "aim": 0.014726938415461521,
+  "speed": -0.09915452550548759,
+  "ar": 0.023161238168345966,
+  "od": -0.0942302031439843,
+  "cs": -0.03730462608744374,
+  "bpm": 0.16367846410617068,
+  "note_density": -0.0901563244644792,
+  "slider_ratio": 0.1728053802851374,
+  "hit_length": 0.07579035183223948
+ }
+}

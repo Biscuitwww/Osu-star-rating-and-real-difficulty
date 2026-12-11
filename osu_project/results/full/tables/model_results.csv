@@ -1,0 +1,7 @@
+model,MAE_pts,MAE_fold_sd_pts,RMSE_pts,R2,train_rows,seconds
+Baseline: global mean,5.1232,0.0281,6.4766,-0.0001,all,0.2
+"A1 Linear regression (star, log pp, star×log pp)",4.4957,0.0285,5.8537,0.183,all,1.9
+"A2 Gradient boosting (star, log pp)",4.3034,0.0281,5.6463,0.2399,all,36.9
+B1 Linear regression (+ map attributes),4.3092,0.0177,5.6047,0.251,all,6.4
+B2 Random forest (+ map attributes),4.063,0.0169,5.363,0.3142,250000,397.2
+B3 Gradient boosting (+ map attributes),3.9582,0.0229,5.2477,0.3434,all,56.4

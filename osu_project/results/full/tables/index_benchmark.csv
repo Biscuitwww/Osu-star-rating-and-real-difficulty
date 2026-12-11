@@ -1,0 +1,3 @@
+setting,ms_per_query,query_plan
+no index,135.24833882000053,SCAN analysis_scores
+index on beatmap_id,0.04279832999941391,SEARCH analysis_scores USING INDEX idx_an_map (beatmap_id=?)

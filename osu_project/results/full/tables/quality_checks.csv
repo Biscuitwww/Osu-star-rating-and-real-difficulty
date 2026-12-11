@@ -1,0 +1,19 @@
+check,value
+raw_score_rows,3585255.0
+raw_distinct_players,6912.0
+raw_distinct_maps,142993.0
+scores_without_pp (Loved / unranked maps),112502.0
+duplicate_player_map_pairs (one best score per mod combination),505351.0
+pct_nomod_scores,65.6
+scores_referencing_missing_beatmap (orphans),18.0
+scores_referencing_missing_user (orphans),0.0
+played_maps_without_nomod_star_rating,12.0
+star_rating_mismatches_between_tables (|diff| > 0.01),0.0
+users_with_zero_pp,0.0
+analysis_rows_before_map_filters,1859735.0
+maps_with_fewer_than_30_scores,115809.0
+"legacy_maps_removed (>= 30 scores, file version < 9)",284.0
+final_rows,1130710.0
+final_maps,12424.0
+final_players,6719.0
+foreign_key_violations (PRAGMA foreign_key_check),18.0

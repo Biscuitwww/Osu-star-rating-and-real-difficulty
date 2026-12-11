@@ -1,0 +1,30 @@
+{
+ "n_rows": 1130710,
+ "n_maps": 12424,
+ "n_players": 6719,
+ "spearman_star_vs_mean_acc": 0.11193800571884242,
+ "p_star_vs_mean_acc": 6.177784360996119e-36,
+ "spearman_star_vs_mean_player_pp": 0.9242207304296395,
+ "p_star_vs_mean_player_pp": 0.0,
+ "acc_mean": 0.913928228630088,
+ "acc_median": 0.9286384976525821,
+ "acc_skew": -1.1596725992314312,
+ "acc_share_above_90": 0.6515233791157768,
+ "pp_median": 663.125,
+ "pp_skew": 2.405344991333048,
+ "logpp_skew": -0.6857572959722676,
+ "maps_total": 128517,
+ "maps_below_30": 115809,
+ "median_scores_per_map": 4.0,
+ "spearman_star_with": {
+  "aim": 0.982,
+  "speed": 0.898,
+  "ar": 0.95,
+  "od": 0.898,
+  "cs": 0.469,
+  "bpm": 0.406,
+  "note_density": 0.914,
+  "slider_ratio": -0.628,
+  "hit_length": 0.189
+ }
+}
